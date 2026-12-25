@@ -1,3 +1,3 @@
-# Đi Học Online và Nấu Phở
+# Đi Học Online, Nấu Phở và Làm Đồ Ăn Online
 
-Hai trò chơi nhỏ chơi ngay trên trình duyệt. Giữ mọi quyền: xem tệp LICENSE.
+Ba trò chơi nhỏ chơi ngay trên trình duyệt. Giữ mọi quyền: xem tệp LICENSE.
