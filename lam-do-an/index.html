@@ -10,7 +10,7 @@
 <meta property="og:title" content="Làm Đồ Ăn Online"><meta property="og:description" content="Vào bếp 3D nấu món Việt và mời khách cùng bạn bè. Chơi ngay, không cần tài khoản."><meta property="og:type" content="website"><meta property="og:image" content="https://ab-oop.github.io/play/lam-do-an/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <canvas id="view" aria-label="Sân bếp 3D"></canvas>
@@ -38,6 +38,7 @@
   <h1 id="st">Làm Đồ Ăn Online</h1>
   <canvas id="pv" width="1280" height="880" aria-hidden="true"></canvas>
   <div class="row3" id="kinds"></div>
+  <button id="draw" class="pale"></button>
   <h3>Mũ</h3><div class="row3" id="hats"></div>
   <h3>Màu áo</h3><div id="cloths"></div>
   <h3><label for="name">Tên đầu bếp</label></h3>
@@ -46,7 +47,12 @@
   <p class="tip">WASD hoặc mũi tên để đi, kéo để xoay nhìn, bấm xuống đất để đi tới đó.</p>
 </div></div>
 
+<div id="paint" class="veil" hidden><div class="sheet cream" role="dialog" aria-modal="true" aria-labelledby="pt"><header><div><h2 id="pt">Tự vẽ nhân vật</h2><p>Kéo chuột hoặc ngón tay ngay trên đầu nhân vật.</p></div><button id="px" class="rx" aria-label="Đóng"></button></header>
+  <div id="pbody"><div id="pl"><canvas id="pad" width="1024" height="1024" aria-label="Khung vẽ"></canvas><div id="prev"><canvas id="pp1" width="360" height="360" aria-hidden="true"></canvas><canvas id="pp2" width="360" height="360" aria-hidden="true"></canvas></div></div>
+  <div id="pr"><div id="ptab" class="seg"></div><div id="pside" class="seg" hidden></div><div id="pcol"></div><div class="two"><div id="psize"></div></div><div id="ptool" class="seg"></div><h3>Vẽ tiếp từ mẫu</h3><div id="pset"></div><p id="pnote"></p></div></div>
+  <footer><button id="pdef" class="pale" hidden>Về kiểu có sẵn</button><button id="pok" class="gold">Dùng hình này</button></footer></div></div>
+
 <script src="three.min.js"></script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
