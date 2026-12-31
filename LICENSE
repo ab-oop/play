@@ -3,7 +3,7 @@ Copyright (c) 2026 ab-oop. All rights reserved.
 You may play these games on this website. You may not copy, modify, republish or sell the games, their code or their artwork without written permission.
 
 Three.js (di-hoc/three.min.js and lam-do-an/three.min.js) is a separate work under the MIT License, copyright three.js authors.
-pho/app.js contains @noble/curves and @noble/hashes, under the MIT License in full below.
+pho/app.js, di-hoc/app.js and di-hoc/app.en.js contain @noble/curves and @noble/hashes, under the MIT License in full below.
 This notice does not limit rights that GitHub's Terms of Service give to GitHub users, such as viewing and forking.
 
 --- @noble/curves, @noble/hashes ---
